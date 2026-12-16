@@ -22,7 +22,7 @@ If you previously installed the diagnostic file `crash_traceback_log.py`, remove
 that plugin file before installing this one. Install only one copy.
 
 The plugin runs automatically during plugin initialization and adds no menu.
-It requires Moleditpy 5.x and Python 3.9–3.14, supports Windows, macOS and Linux
+It requires Moleditpy 5.x and Python 3.9 or later, supports Windows, macOS and Linux
 (including WSL), and has no additional package dependencies.
 
 ## Read the log
@@ -65,7 +65,7 @@ python -m unittest discover -s tests -v
 
 Tests use only the standard library. Subprocess checks verify actual traceback
 output and a controlled fatal exit without crashing the test runner. CI runs
-Python 3.9–3.14 on Windows, macOS and Linux.
+Python 3.9 or later on Windows, macOS and Linux.
 
 ## License
 

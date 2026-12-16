@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 — 2026-12-16
+
+- `PLUGIN_SUPPORTED_PYTHON_VERSION` is now `">=3.9"` (was `">=3.9, <3.15"`): the plugin no longer declares an upper Python bound, so the Plugin Installer stops warning on Python 3.15 and later. Metadata only; no code or behaviour changes.
+
 ## 1.0.0 — 2026-11-14
 
 - First stable release; no change in behaviour since 0.1.0.
